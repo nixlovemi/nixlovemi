@@ -1,5 +1,5 @@
 # Hi, I'm Leandro Parra 👋
-### Senior Software Engineer & Solutions Architect | Based in Montreal, QC
+### Senior Software Engineer & Solutions Architect | Based in Ottawa, QC
 
 I am a results-driven Software Engineer with 15+ years of experience designing, building, and optimizing scalable web ecosystems and enterprise ERP solutions. I specialize in backend architecture, high-performance database management, and agile team leadership.
 
