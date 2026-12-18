@@ -5,7 +5,7 @@ I am a results-driven Software Engineer with 15+ years of experience designing, 
 
 - 🛠️ **Core Tech Stack:** PHP (Symfony, Laravel), JavaScript (Vue, Angular, Ionic), PostgreSQL, MySQL, and Docker.
 - 🚀 **What I focus on:** Clean Code, SOLID principles, performance tuning, and turning complex business requirements into robust software architectures.
-- 👨‍💻 **Current status:** Open to Senior Backend, Tech Lead, or Software Architect roles in Montreal or Remote within Canada.
+- 👨‍💻 **Current status:** Open to Senior Backend, Tech Lead, or Software Architect roles in Ottawa or Remote within Canada.
 
 ---
 
@@ -21,4 +21,4 @@ I am a results-driven Software Engineer with 15+ years of experience designing, 
 ## 🗂️ Featured Open-Source Projects & Studies
 *(Below you will find some of my personal projects, architectural spikes, and technology playgrounds. Due to Non-Disclosure Agreements (NDAs), my large-scale commercial work for SaaS platforms and enterprise ERPs remains in private enterprise repositories.)*
 
-📬 **Feel free to connect with me on [LinkedIn](COLE_AQUI_O_LINK_DO_SEU_LINKEDIN)!**
+📬 **Feel free to connect with me on [LinkedIn](https://www.linkedin.com/in/leandroparra/)!**
